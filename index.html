@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Таск-менеджер</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="light">
+    <h1>Таск-менеджер</h1>
+
+    <button id="theme-toggle">Сменить тему</button>
+
+    <div>
+        <input type="text" id="task-input" placeholder="Введите задачу">
+        <input type="date" id="deadline-input">
+        <input type="text" id="tag-input" placeholder="Тег (нажмите Enter)">
+        <button onclick="addTag()">Добавить тег</button>
+        <button onclick="addTask()">Добавить задачу</button>
+        <div id="tags-container"></div>
+    </div>
+
+    <div>
+        <input type="text" id="search-input" placeholder="Поиск по задачам" oninput="searchTasks()">
+    </div>
+
+    <div id="tasks-container"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
